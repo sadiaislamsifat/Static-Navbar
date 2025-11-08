@@ -1,0 +1,211 @@
+.container {
+    max-width: 1600px;
+    height: auto;
+    padding-left:  160px;
+    padding-right: 160px;
+}
+/* nav one */
+
+.navbar-wrapper{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding-bottom: 24px;
+    padding-top: 24px;
+}
+
+.heading-one {
+    color: rgb(25, 25, 48);
+    text-align: center;
+}
+
+.ebc-Logo{
+    width: 122.59px;
+    height: auto;
+}
+
+.Nav-Menu{
+   list-style: none;
+   display: flex;
+   gap: calc(32px);
+}
+
+.Nav-Menu li a{
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #0A1E34;
+    line-height: 100%;
+    letter-spacing: 0%;
+    align-items: center;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.Nav-Menu li a:hover{
+    color: #007AFF;
+    cursor: pointer;
+}
+
+.trial-button{
+    border: 1px solid #007AFF;
+    border-radius: 100px;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    background-color: transparent;
+    font-family: 'poppins', sans-serif; color: hsla(211, 100%, 60%, 1);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.trial-button:hover{
+    background-color: #007AFF;
+    color: #ffffff;
+}
+
+
+
+
+
+/* nav two */
+.Navigation-Wrapper{
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-bottom : 2px dashed #F74070;
+    border-top : 2px dashed #F74070;
+}
+.Massimo.png{
+    width: 156px;
+    height: auto;
+}
+.Navigation-Two{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Navigation-Menu-Two{
+    list-style: none;
+    display: flex;
+    background-color: #FFF2F6;
+    border-radius: 12px;
+    padding: 16px 0px;
+    align-items: center;
+    margin: 0;
+}
+.Navigation-Menu-Two li{
+    margin: 0;
+    padding: 0;
+}
+.Navigation-Menu-Two li a{
+    text-decoration: none;
+    font-family: 'poppins' , sans-serif; color: #080D26;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    padding: 16px 30px;
+    border-radius: 12px;
+    letter-spacing: -2%;
+    transition: background-color 0.6s ease, color 0,6s ease;
+}
+.Navigation-Menu-Two li a:hover{
+    background-color: #F74070;
+    color: #FFFFFF;
+}
+
+.primary-button-wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.left-arrow{
+    width: 25px;
+    height: auto;
+}
+.right-arrow{
+    width: 25px;
+    height: auto;
+}
+.login-button-wrapper{
+    display: flex;
+}
+.login-button-link{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    font-family: 'poppins', sans-serif; color: #080D26;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -2%;
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.login-button-link:hover .left-arrow{
+    transform: translateX(-5px);
+}
+.login-button-link:hover .right-arrow{
+    transform: translateX(5px);
+}
+.login-button-link:hover img{
+    filter: invert(44%) sepia(91%) saturate(1500%) hue-rotate(320deg) brightness(100%) contrast(97%);
+}
+
+.right-moving-arrow{
+    width: 25px;
+    height: auto;
+}
+.signup-button-link{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    font-family: 'poppins', sans-serif; color: #080D26;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: -2%;
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.signup-button-link:hover{
+    color: #F74070;
+}
+.signup-button-link:hover .right-moving-arrow{
+    transform: translateX(5px);
+}
+.signup-button-link:hover img{
+    filter: invert(44%) sepia(91%) saturate(1500%) hue-rotate(320deg) brightness(100%) contrast(97%);
+}
+
+/*nav three*/
+
+
+
+
+
+
+
+
+
+
+
+
+
